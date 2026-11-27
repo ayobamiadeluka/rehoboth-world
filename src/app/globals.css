@@ -1,0 +1,187 @@
+
+@import "tailwindcss";
+
+/* =========================================
+   RECHOBOTHWORLD BRAND COLOURS
+========================================= */
+
+:root {
+  /* Primary brand colours */
+  --purple: #48144f;
+  --purple-dark: #321039;
+  --gold: #ff790f;
+
+  /* Supporting colours */
+  --orange: #ff4f0a;
+  --lavender: #eadcf0;
+  --lavender-dark: #cbb3d3;
+
+  /* Text and backgrounds */
+  --ink: #190e1d;
+  --muted: #716678;
+  --surface: #ffffff;
+  --page: #fefcff;
+
+  /* Effects */
+  --brand-gradient: linear-gradient(135deg, #48144f, #321039);
+  --accent-gradient: linear-gradient(135deg, #ff790f, #ff4f0a);
+}
+
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--lavender);
+  color: var(--purple-dark);
+}
+
+/* =========================================
+   LAYOUT
+========================================= */
+
+.container {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--purple);
+  color: #ffffff;
+  padding: 12px 20px;
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--purple-dark);
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #ffffff;
+  padding: 12px 20px;
+  font-weight: 800;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-gold:hover {
+  background: var(--orange);
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   CARDS
+========================================= */
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--lavender);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 8px 30px rgba(72, 20, 79, 0.06);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--lavender-dark);
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   SECTION LABELS
+========================================= */
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   FORM ELEMENTS
+========================================= */
+
+input,
+textarea,
+select {
+  color: var(--ink);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid var(--lavender-dark);
+  outline-offset: 2px;
+}
+
+/* =========================================
+   BRAND BACKGROUND UTILITIES
+========================================= */
+
+.brand-background {
+  background: var(--brand-gradient);
+  color: #ffffff;
+}
+
+.brand-accent {
+  background: var(--accent-gradient);
+  color: #ffffff;
+}
+
+.brand-text {
+  color: var(--purple);
+}
+
+.brand-highlight {
+  color: var(--gold);
+}
+
+.brand-soft-background {
+  background: var(--lavender);
+}

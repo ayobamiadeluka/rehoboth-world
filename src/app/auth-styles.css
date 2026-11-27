@@ -1,0 +1,21 @@
+﻿.auth-shell{min-height:80vh;display:grid;place-items:center;padding:40px 18px;background:linear-gradient(135deg,#faf7ff,#fffaf0)}
+.auth-card{width:min(100%,460px);background:white;padding:38px;border:1px solid #eee6f7;border-radius:22px;box-shadow:0 18px 55px #2c17420d}
+.brand-mark{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:#4b267d;color:#f5c75e;font-size:26px;font-weight:800}
+.eyebrow{letter-spacing:.16em;font-size:11px;font-weight:800;color:#7650a3;margin:14px 0}
+.auth-card h1,.dashboard h1{font-size:30px;line-height:1.15;color:#241637;margin:8px 0}
+.muted{color:#746b7d;line-height:1.6}.center{text-align:center;margin-top:18px}
+.auth-card form{display:grid;gap:16px;margin-top:24px}
+.auth-card label{display:grid;gap:7px;font-weight:650;color:#30233d;font-size:14px}
+.auth-card input{width:100%;padding:13px 14px;border:1px solid #ded6e7;border-radius:10px;font:inherit;outline-color:#7650a3}
+.auth-card button,.dashboard button{border:0;border-radius:10px;padding:13px 17px;background:#4b267d;color:white;font-weight:750;cursor:pointer}
+.auth-card button:disabled{opacity:.65;cursor:wait}.auth-card a,.dashboard a{color:#68409a;font-weight:700;text-decoration:none}
+.notice{background:#fff6e4;color:#68480c;border:1px solid #f0d99f;padding:12px;border-radius:10px;line-height:1.5}
+.dashboard{max-width:1100px;margin:0 auto;padding:48px 22px;color:#241637}
+.dash-head{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.dash-head .eyebrow{margin:0 0 10px}.secondary{background:#eee7f5!important;color:#4b267d!important}
+.dash-panel,.stat{background:white;border:1px solid #eee6f7;border-radius:18px;padding:24px;margin:18px 0}
+.stats-grid,.course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.stat{display:grid;gap:8px;margin:0}.stat strong{font-size:32px;color:#4b267d}
+.course-card{padding:18px;border:1px solid #eee6f7;border-radius:14px}.course-card h3{margin:12px 0 5px}
+.pill{display:inline-block;background:#f3edf9;color:#68409a;border-radius:30px;padding:5px 10px;font-size:12px;font-weight:700}
+.course-list{list-style:none;padding:0}.course-list li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #eee}

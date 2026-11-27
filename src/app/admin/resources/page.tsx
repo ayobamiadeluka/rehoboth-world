@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function AdminResourcesPage(){return <main className="mx-auto max-w-3xl px-5 py-12"><h1 className="text-3xl font-bold">Lesson resources</h1><p className="mt-2 text-slate-600">Resource uploads are managed from the platform management page.</p><Link className="mt-5 inline-block font-semibold text-purple-700" href="/admin/platform">Open platform management →</Link></main>}
